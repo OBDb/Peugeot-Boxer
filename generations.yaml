@@ -1,0 +1,12 @@
+references:
+  - "https://en.wikipedia.org/wiki/Fiat_Ducato"
+
+generations:
+  - name: "First Generation (Type 230/244)"
+    start_year: 1994
+    end_year: 2006
+    description: "Large van built with the FIAT Ducato and Citroën Jumper."
+  - name: "Second Generation (Type 250/290)"
+    start_year: 2006
+    end_year: null
+    description: "Large van built with the FIAT Ducato and Citroën Jumper, with HDi and BlueHDi diesels and, from 2020, a battery-electric e-Boxer."
